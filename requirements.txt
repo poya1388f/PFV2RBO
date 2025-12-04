@@ -1,0 +1,8 @@
+aiogram
+aiohttp
+requests
+pillow
+aiogram
+aiohttp
+pillow
+requests
